@@ -1,0 +1,32 @@
+filename = 'showkeybinds-21.11.0.3-v21.11.0.3-fabric.jar'
+name = 'Show Keybinds'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.11' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'showkeybinds-21.11.0.3'
+
+[download]
+hash = '316d70ddc8edd221e0896f622e532969f52d8db4d17320af0f8dd3b77f6cae9c572a5e899992a9b97acd147efbe8760630a0a03baf354ca248fd6c12929c9311'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/zaElPFa3/versions/5PV9Yvfj/showkeybinds-21.11.0.3-v21.11.0.3-fabric.jar'
+
+[update.modrinth]
+mod-id = 'zaElPFa3'
+version = '5PV9Yvfj'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'
+version = 'qMxkrrmq'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lhGA9TYQ'
+type = 'REQUIRED'
+version = '9eRDsZKH'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'
+version = 'e0mxOOIE'
